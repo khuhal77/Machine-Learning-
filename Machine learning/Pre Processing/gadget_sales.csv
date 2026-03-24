@@ -1,0 +1,7 @@
+Product_ID,Category,Size,Customer_Rating,Shipping_Method
+101,Smartphone,Small,Good,Standard
+102,Laptop,Large,Excellent,Express
+103,Tablet,Medium,Average,Standard
+104,Laptop,Large,Good,Express
+105,Smartphone,Small,Average,Overnight
+106,Tablet,Medium,Excellent,Standard
